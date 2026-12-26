@@ -1,0 +1,11 @@
+# Archived. Pins as in the kept bots; not yet installed fresh.
+llama-index-core==0.14.12
+llama-index-embeddings-huggingface==0.6.1
+llama-index-llms-openai-like==0.7.1
+llama-index-vector-stores-chroma>=0.4.1
+sentence-transformers==5.6.0
+chromadb==1.5.9
+pandas==2.2.3
+openpyxl
+streamlit==1.60.0
+python-dotenv==1.2.4

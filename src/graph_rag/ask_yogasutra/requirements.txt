@@ -1,0 +1,18 @@
+networkx==3.2.1
+rdflib==7.0.0
+graphviz==0.21
+matplotlib==3.10.8
+pyvis==0.3.2
+streamlit-agraph==0.0.45
+pyarrow==23.0.1
+streamlit==1.60.0
+sentence-transformers==5.6.0
+llama-index-core==0.14.12
+llama-index-llms-openai-like==0.7.1
+llama-index-embeddings-huggingface==0.6.1
+python-dotenv==1.2.4
+psutil==5.9.8
+
+# Benchmark testing dependencies
+scikit-learn==1.7.2
+numpy==2.2.6

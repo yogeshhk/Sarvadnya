@@ -1,0 +1,21 @@
+Everyday health: a short sample text
+
+Written for this repository and free to reuse under CC0. It is demonstration data for a retrieval bot and is not medical advice. For any health problem, ask a doctor; in an emergency, call the local emergency number.
+
+Minor burns
+Cool a minor burn under cool running water for about twenty minutes. Remove rings or tight items near the burn before it swells. Do not put ice, butter or toothpaste on it. Cover it loosely with a clean dressing. Get medical help for large or deep burns, burns on the face, hands or genitals, and electrical or chemical burns.
+
+Nosebleed
+Sit up and lean slightly forward. Pinch the soft part of the nose for ten to fifteen minutes and breathe through the mouth. Do not tilt the head back. Get medical help if the bleeding does not stop after about twenty minutes or follows a head injury.
+
+Fever
+A body temperature of about 38 degrees Celsius or more is usually called a fever. Drink enough fluid and rest. A very young baby with a fever needs a doctor at once, as does anyone with a stiff neck, difficulty breathing or confusion.
+
+Dehydration
+Signs of dehydration include thirst, a dry mouth, dark urine and tiredness. Sip water often. After diarrhoea or vomiting, an oral rehydration solution replaces both water and salts.
+
+Diabetes
+Diabetes is a condition in which blood sugar stays too high. In type 1 the body makes little or no insulin. In type 2 the body does not use insulin well. Common signs include great thirst, passing urine often and tiredness. A blood test confirms it.
+
+High blood pressure
+High blood pressure usually causes no symptoms, so it is found by measuring it. Less salt, regular physical activity, not smoking and prescribed medicines help to control it.

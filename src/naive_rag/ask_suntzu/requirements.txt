@@ -1,0 +1,9 @@
+# Archived. For main_driver.py; the older cmd_main.py uses the spring 2023 llama_index API and is not run.
+# Pins as in the kept bots; not yet installed fresh.
+langchain-core==1.6.10
+langchain-community==0.4.1
+langchain-huggingface==1.2.1
+langchain-openai==1.1.14
+langchain-text-splitters==1.1.2
+sentence-transformers==5.6.0
+faiss-cpu==1.16.0

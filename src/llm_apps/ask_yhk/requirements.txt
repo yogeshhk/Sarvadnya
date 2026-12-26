@@ -1,0 +1,6 @@
+# Archived. For streamlit_lmstudio.py; the older streamlit_main.py uses 2023 LangChain agents and is not run.
+# Pins as in the kept bots; not yet installed fresh.
+streamlit==1.60.0
+openai==2.32.0
+pandas==2.2.3
+python-dotenv==1.2.4

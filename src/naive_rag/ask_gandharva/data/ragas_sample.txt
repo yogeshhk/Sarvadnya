@@ -1,0 +1,27 @@
+Ragas in Hindustani music: a short sample text
+
+Written for this repository and free to reuse under CC0. It is a brief teaching sample. Traditions differ between gharanas, so check any point with a teacher or a standard reference.
+
+Raga
+A raga is a melodic framework. It is more than a scale: it has a characteristic ascent (aroha) and descent (avaroha), notes that are stressed, and typical phrases (pakad) by which a listener recognises it.
+
+Swara
+The seven basic notes are Sa, Re, Ga, Ma, Pa, Dha and Ni. Re, Ga, Dha and Ni have a lower, flat form (komal). Ma has a raised, sharp form (tivra). Sa and Pa do not change.
+
+Vadi and samvadi
+The vadi is the most important note of a raga. The samvadi is the second most important note, usually a fourth or fifth away from the vadi.
+
+Thaat
+In the system popularised by V. N. Bhatkhande, ragas are grouped under ten parent scales called thaats: Bilawal, Kalyan, Khamaj, Bhairav, Poorvi, Marwa, Kafi, Asavari, Bhairavi and Todi.
+
+Raga Yaman
+Yaman belongs to the Kalyan thaat. It uses tivra Ma and the natural forms of the other notes. Its vadi is Ga and its samvadi is Ni. It is sung in the early evening.
+
+Raga Bhairav
+Bhairav belongs to the Bhairav thaat. It uses komal Re and komal Dha. Its vadi is Dha and its samvadi is Re. It is a morning raga.
+
+Raga Bhupali
+Bhupali is a pentatonic raga of the Kalyan thaat. It uses Sa, Re, Ga, Pa and Dha, and leaves out Ma and Ni. Its vadi is Ga and its samvadi is Dha. It is sung in the evening.
+
+Tala
+Tala is the rhythmic cycle. Teental has sixteen beats in four equal parts. The first beat of the cycle is called sam.

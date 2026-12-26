@@ -1,0 +1,10 @@
+# Archived. Pins as in the kept bots; not yet installed fresh.
+streamlit==1.60.0
+pandas==2.2.3
+openpyxl
+numpy==2.2.6
+networkx==3.2.1
+sentence-transformers==5.6.0
+chromadb==1.5.9
+openai==2.32.0
+python-dotenv==1.2.4

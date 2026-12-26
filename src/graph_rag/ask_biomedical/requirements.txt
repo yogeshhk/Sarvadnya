@@ -1,0 +1,9 @@
+# Archived. Pins as in the kept bots; not yet installed fresh.
+# The commented-out local-model code would also need transformers>=5.25.0 and torch>=2.13.0.
+streamlit==1.60.0
+streamlit-chat==0.1.1
+openai==2.32.0
+python-dotenv==1.2.4
+# Knowledge graph mode only
+langchain-community==0.4.1
+neo4j>=5.18.0

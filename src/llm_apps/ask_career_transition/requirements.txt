@@ -1,0 +1,5 @@
+# Archived. Pins as in the kept bots; not yet installed fresh.
+langchain-core==1.6.10
+langchain-openai==1.1.14
+python-dotenv==1.2.4
+colorama>=0.4.6

@@ -1,0 +1,10 @@
+# Archived. Based on https://github.com/AIAnytime/Llama2-Medical-Chatbot
+# Pins as in the kept bots; not yet installed fresh.
+chainlit==2.12.0
+langchain-classic==1.0.7
+langchain-core==1.6.10
+langchain-community==0.4.1
+langchain-openai==1.1.14
+langchain-text-splitters==1.1.2
+sentence-transformers==5.6.0
+faiss-cpu==1.16.0

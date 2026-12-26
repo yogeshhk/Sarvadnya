@@ -1,0 +1,9 @@
+{
+  "APP_NAME": "Ask Kautilya",
+  "MODEL_NAME": "LMStudio",
+  "DOCS_INDEX": "models/docs.index",
+  "FAISS_STORE_PKL": "models/faiss_store.pkl",
+  "FILES_PATHS": [
+    "data/Arthashastra_of_Chanakya_English_small.txt"
+  ]
+}

@@ -1,0 +1,15 @@
+# Archived. For ingest.py, cmd_main.py and streamlit_main.py. Pins as in the kept bots; not yet installed fresh.
+streamlit==1.60.0
+langchain-classic==1.0.7
+langchain-core==1.6.10
+langchain-community==0.4.1
+langchain-huggingface==1.2.1
+langchain-openai==1.1.14
+langchain-text-splitters==1.1.2
+sentence-transformers==5.6.0
+faiss-cpu==1.16.0
+
+# Only for the older ingest_llamaindex.py and chainlit_main.py (not run)
+# llama-index-core==0.14.12
+# llama-index-vector-stores-faiss
+# chainlit==2.12.0

@@ -1,0 +1,50 @@
+{
+  "elements": {
+    "nodes": [
+      {
+        "data": {
+          "id": "I.1",
+          "Devanagari_Text": "अथ योगानुशासनम् ॥ १.१ ",
+          "Sanskrit_Text": "atha yogānuśāsanam",
+          "Word_for_Word_Analysis": "atha—now. yoga—of Yoga, or concentration, contemplation (samādhi) anuśāsanaṃ—a revised text, or explanation.",
+          "references": "Mahabhasya, I.1: atha śabdānuśāsanam https://archive.org/details/mahabhasya_of_patanjali_surendranath_dasgupta/page/n11/mode/2up?view=theater",
+          "tags": "Grammarians",
+          "Vyasa_sanskrit": "\n\nathetyayamadhikārārthaḥ. samādhiḥ. ",
+          "Vyasa_commentary": "“Now.”—This word That which pervades all these planes is called Sārvabhauma, all-pervading.",
+          "Vivekananda_translation": "Now concentration is explained"
+        }
+      },
+      {
+        "data": {
+          "id": "I.2",
+          "Devanagari_Text": "योगश् चित्तवृत्तिनिरोधः ॥ १.२ ",
+          "Sanskrit_Text": "yogaś citta-vṛtti-nirodha",
+          "Word_for_Word_Analysis": "yogaḥ—yoga. citta—of the mind, mental. vṛtti—of the modifications, changes, various forms. nirodhaḥ—restraint.",
+          "tags": "Samkhya, Buddhism, Vṛtti",
+          "Vyasa_sanskrit": "\n\nsarvaśabdāgrahaṇātsaṃprajñāto'pi yoga ityākhyāyate. cittaṃ hi prakhyāpravṛttisthitiśīlatvāttriguṇam.  modifications.",
+          "Vacaspati_commentary": "The second a mind.”",
+          "Vivekananda_translation": " Yoga is restraining the mind – stuff (Chitta) from taking various forms (Vrittis)."
+        }
+	  }
+    ],
+    "edges": [
+      {
+        "data": {
+          "source": "I.1",
+          "target": "I.2",
+          "id": "169f6755-5a6f-4c2e-ac5e-124649bcb8d7"
+        }
+      }
+    ]
+  },
+  "positions": {
+    "I.1": {
+      "x": -1069.1906184015531,
+      "y": -300.58282774606494
+    },
+    "I.2": {
+      "x": 4592.14649995524,
+      "y": 5921.021468776722
+    }
+  }
+}

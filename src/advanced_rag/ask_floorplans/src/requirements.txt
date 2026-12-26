@@ -1,0 +1,10 @@
+# Same list as ../requirements.txt (setup.py reads this file, so keep it to plain pins).
+# For the optional Pinecone store: pip install pinecone-client
+streamlit==1.60.0
+faiss-cpu==1.16.0
+numpy==2.2.6
+plotly==6.6.0
+openai==2.32.0
+pydantic==2.12.5
+sentence-transformers==5.6.0
+python-dotenv==1.2.4

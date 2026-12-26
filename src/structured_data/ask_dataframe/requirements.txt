@@ -1,0 +1,12 @@
+# Archived; not yet installed fresh.
+# Flask app and the table lookup (all that is needed without Rasa)
+flask==3.1.3
+requests==2.33.0
+pandas==2.2.3
+# Only for cia_world_factbook.py
+beautifulsoup4==4.12.3
+
+# Rasa server, optional (USE_RASA=1). Its dependencies are strict, so install it in a separate environment.
+# The versions match config.yml, schema version 3.1.
+# rasa==3.6.21
+# rasa-sdk==3.6.2

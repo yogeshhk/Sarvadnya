@@ -1,0 +1,9 @@
+# Archived. For main_driver.py; the older main_driver_langchain_*.py scripts use 2023 APIs and are not run.
+# Pins as in the kept bots; not yet installed fresh.
+langchain-core==1.6.10
+langchain-community==0.4.1
+langchain-huggingface==1.2.1
+langchain-openai==1.1.14
+langchain-text-splitters==1.1.2
+sentence-transformers==5.6.0
+faiss-cpu==1.16.0

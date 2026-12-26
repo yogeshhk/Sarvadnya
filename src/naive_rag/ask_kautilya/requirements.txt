@@ -1,0 +1,22 @@
+# Archived. Pins as in the kept bots; not yet installed fresh.
+# langchain_streamlit_main.py
+streamlit==1.60.0
+streamlit-chat==0.1.1
+langchain-classic==1.0.7
+langchain-core==1.6.10
+langchain-community==0.4.1
+langchain-huggingface==1.2.1
+langchain-openai==1.1.14
+langchain-text-splitters==1.1.2
+faiss-cpu==1.16.0
+python-dotenv==1.2.4
+# llamaindex_cmd_main.py
+llama-index-core==0.14.12
+llama-index-llms-openai-like==0.7.1
+llama-index-embeddings-huggingface==0.6.1
+rich
+# both
+sentence-transformers==5.6.0
+# Only for MODEL_NAME Groq or Llama2
+# langchain-groq
+# llama-cpp-python

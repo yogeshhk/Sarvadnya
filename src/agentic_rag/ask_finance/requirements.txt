@@ -1,0 +1,15 @@
+docling==2.132.0
+pandas==2.2.3
+numpy==2.2.6
+# Unpinned: Python 3.11+ gets the fully patched Pillow 13; on 3.10 the newest is 12.3.0, which still has advisories.
+Pillow
+sentence-transformers==5.6.0
+chromadb==1.5.9
+langchain-core==1.6.10
+langchain-openai==1.1.14
+langgraph==1.0.10
+openai==2.32.0
+pydantic==2.12.5
+python-dotenv==1.2.4
+streamlit==1.60.0
+pytest==9.0.3

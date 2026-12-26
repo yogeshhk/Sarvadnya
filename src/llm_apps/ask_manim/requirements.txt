@@ -1,0 +1,6 @@
+# Archived; not run since these pins changed. Needs Python 3.11+ (Pillow 13).
+Pillow>=13.0.0
+python-dotenv>=1.2.2
+manim>=0.18.0
+openai>=1.0.0
+streamlit>=1.54.0

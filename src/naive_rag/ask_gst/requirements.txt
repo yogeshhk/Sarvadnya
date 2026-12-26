@@ -1,0 +1,13 @@
+streamlit==1.60.0
+python-dotenv==1.2.4
+langchain-classic==1.0.7
+langchain-core==1.6.10
+langchain-community==0.4.1
+langchain-huggingface==1.2.1
+langchain-openai==1.1.14
+langchain-text-splitters==1.1.2
+sentence-transformers==5.6.0
+faiss-cpu==1.16.0
+# HTML loader
+lxml
+beautifulsoup4
