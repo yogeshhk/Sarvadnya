@@ -1,6 +1,6 @@
 # Chatbots by approach
 
-Each bot is self-contained. **Kept** bots are being repaired; **archived** bots stay as they are.
+Each bot is self-contained. **Kept** bots are the repaired ones; **archived** bots stay as they are. The repository is parked (see the top README).
 
 ## [Naive RAG](./naive_rag)
 

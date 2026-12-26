@@ -9,6 +9,15 @@
 grouped by approach in [`src/`](./src/README.md). It packs up this generation of chatbot work as a finished collection:
 some bots are repaired and kept, the others stay archived for reference.
 
+> **Parked (December 2026).** No new work for now; it restarts on internship interest (open an issue if you have it).
+> Not run so far: the graph mode of `ask_biomedical` (needs a Neo4j server); video rendering in `ask_manim`; GraphRAG
+> answering and the benchmark in `ask_yogasutra`; the fine-tuning scripts and their pages, and the embedding-model
+> retrieval, in `ask_manahprarupe`; the Streamlit page of `ask_almanack`; the document parser of `ask_finance` (its
+> page was checked with a stand-in answer only); the Chainlit pages of `ask_bharat`, `ask_gandharva` and
+> `ask_medicine` (they do not import on the current pins); the Rasa mode of `ask_dataframe`; the older scripts on 2023
+> APIs; and a fresh install of the rewritten `requirements.txt` files. No archived bot has been run on LM Studio
+> itself. Details are in [TODO.md](./TODO.md) and each bot's README.
+
 ![Ask GST demo — asking "Who decides the rates?" and getting "1st July 2017"](./assets/screenshot_ask_gst.jpg)
 
 Chatbots can be real WoW!! The recent evidence is: ChatGPT. Now that they are more human-like with the latest LLMs (Large Language Models). But these LLMs are Pretrained on their own (HUGE) data. Mere mortals don't have any ways ($$, time, expertise) to train own LLMs. RAG and/or Fine-tuning is the way out for Domain Adaptation ie. LLMs answering on your corpus. This repo is a collection of various [PoCs (Proof-of-Concepts)](./src/README.md) to interface custom data using LLMs.

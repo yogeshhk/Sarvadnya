@@ -1,5 +1,9 @@
 # TODO: Sarvadnya
 
+**Parked (author, 2026-12-26).** No new work until there is internship interest. Everything below waits.
+
+## Parked
+
 Open actions only. Plan (author, 2026-12-24): repair the bots worth keeping, archive the rest. No new framework.
 
 Kept: `ask_yogasutra`, `ask_bharat`, `ask_gst`, `ask_manahprarupe`, `ask_finance`, `ask_floorplans`, `ask_wikipedia`,
