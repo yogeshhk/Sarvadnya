@@ -1,0 +1,11 @@
+{
+  "plan_001": {
+    "name": "2BHK Residential Unit - Type A",
+    "total_area": 95.0,
+    "level": 5,
+    "bedroom_count": 2,
+    "bathroom_count": 2,
+    "total_rooms": 7,
+    "vector_index": 0
+  }
+}

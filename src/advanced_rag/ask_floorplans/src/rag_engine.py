@@ -244,15 +244,18 @@ class RAGEngine:
 
         # Generate answer with the language model
         system_prompt = """You are an architectural assistant helping users find floor plans.
-Based on the retrieved floor plans, provide a helpful answer to the user's query.
-Be specific and reference the floor plans by name."""
+Answer the user's query from the retrieved floor plans, referencing them by name.
+The retrieved list is all you know about each plan: name, area, bedroom count and bathroom count.
+State no other detail. Do not mention or guess amenities, fixtures, furniture, wardrobes, balconies,
+layout, views or condition. If the query asks about something the list does not give, say that the
+stored plan data does not include it. Keep the answer short."""
         
         user_prompt = f"""Query: {query}
 
 Retrieved Floor Plans:
 {search_results['context']}
 
-Please provide a helpful answer based on these floor plans."""
+Answer using only the facts listed above."""
         
         try:
             response = self.client.chat.completions.create(
@@ -261,7 +264,7 @@ Please provide a helpful answer based on these floor plans."""
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": user_prompt}
                 ],
-                temperature=0.7
+                temperature=0
             )
             
             answer = response.choices[0].message.content

@@ -12,14 +12,8 @@ only (author, 2026-12-26), with LM Studio and a small model (`qwen/qwen3-1.7b`),
 and answers in seconds, but its free tier allows 100 requests a day per model. Redirect the client at run time and keep
 the LM Studio default. Results are in `docs/bot_scores.md`; no archived bot has yet been run on LM Studio itself.
 
-- [ ] First check that LM Studio obeys `max_completion_tokens`, which `ChatOpenAI(max_tokens=...)` sends. If not, pass
-      `extra_body={"max_tokens": 2048}` in `ask_suntzu`, `ask_faqs`, `ask_kautilya` and `ask_career_transition`.
-      `ask_almanack`, `ask_essays` and `ask_bharat` set no limit at all.
 - [ ] `ask_biomedical`: the graph mode needs `neo4j` (not installed) and a running server; the general modes work.
 - [ ] `ask_manim`: rendering needs `manim` and ffmpeg (not installed); the code generation works.
-- [ ] `ask_suntzu`: retrieval misses the "know the enemy and know yourself" passage; try larger chunks or more of them.
-- [ ] `ask_floorplans`: `answer_question` adds amenities (wardrobes, fixtures) that are not in the stored plan; tighten its
-      prompt.
 - [ ] `ask_yogasutra`: GraphRAG has still not answered. Building its index makes about one model call per node (195 on the
       full graph), over the Groq daily limit: use LM Studio, or a graph cut to the first 14 sutras, enough for two of the
       three questions. Then the benchmark (`python tests/run_benchmark.py --config baseline_fast`).
@@ -29,7 +23,9 @@ the LM Studio default. Results are in `docs/bot_scores.md`; no archived bot has 
 - [ ] `ask_finance`: run `document_parser.py`. It downloads Docling models (sizes and licences in its README; needs the
       author's yes). The new `streamlit_main.py` was checked with a stand-in answer only.
 - [ ] Chainlit pages of `ask_bharat`, `ask_gandharva`, `ask_medicine`: Chainlit 1.0.200 in `genai` does not import; needs
-      2.12.0.
+      2.12.0. Not upgraded (2026-12-26): in `genai` it would move `protobuf` to 6.x (Google Cloud packages need below 5)
+      and `opentelemetry-instrumentation` past the version its FastAPI and ASGI plugins pin; with `protobuf` held, pip
+      cannot resolve. Needs a separate env (author's yes) or dropping the Chainlit pages.
 - [ ] `ask_dataframe`: the Rasa mode (`USE_RASA=1`) needs `rasa`, not installed. The default mode needs nothing.
 - [ ] The rewritten `requirements.txt` files have not been installed fresh.
 
