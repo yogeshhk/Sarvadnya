@@ -5,9 +5,6 @@ Open actions only. Plan (author, 2026-12-24): repair the bots worth keeping, arc
 Kept: `ask_yogasutra`, `ask_bharat`, `ask_gst`, `ask_manahprarupe`, `ask_finance`, `ask_floorplans`, `ask_wikipedia`,
 `ask_faqs_chatbot`. All others are archived; each bot sits in its approach folder.
 
-## Author: now (before the history clean-up)
-- [ ] Private backup outside the repo, then the data and history clean-up. Afterwards work only from a fresh clone.
-
 ## Every bot: data and end-to-end run
 Goal (author, 2026-12-25): every bot, kept and archived, has free data and shows inference end to end. Run on the CPU
 only (author, 2026-12-26), with LM Studio and a small model (`qwen/qwen3-1.7b`), when no other heavy job is running: on
@@ -22,15 +19,12 @@ and answers in seconds: redirect the client at run time and keep the LM Studio d
 
 | Bot | Run |
 |---|---|
-| `ask_faqs` | `streamlit run streamlit_main.py`, "What is GST?" |
-| `ask_kautilya` | `python llamaindex_cmd_main.py`; `streamlit run langchain_streamlit_main.py` |
-| `ask_biomedical` | `streamlit run streamlit_app.py`, the two general modes; the graph mode needs `neo4j` and a server |
-| `ask_career_transition` | `python cmd_midcareer_transition.py` |
-| `ask_yhk` | `streamlit run streamlit_lmstudio.py`, Titanic sample, "How many passengers survived?" |
+| `ask_biomedical` | graph mode only: needs `neo4j` (not installed) and a running server; the general modes work |
 | `ask_manim` | needs `manim` and ffmpeg (not installed) to render |
 
 - [ ] `ask_suntzu`: retrieval misses the "know the enemy and know yourself" passage; try larger chunks or more of them.
-- [ ] `ask_floorplans`: the "no stored plan" reply has not been run live.
+- [ ] `ask_floorplans`: `answer_question` adds amenities (wardrobes, fixtures) that are not in the stored plan; tighten its
+      prompt.
 - [ ] `ask_yogasutra`: GraphRAG on the three questions; the benchmark with a real model
       (`python tests/run_benchmark.py --config baseline_fast`).
 - [ ] `ask_manahprarupe`: in `streamlit_app.py` press "Process Data", then ask the three questions.
@@ -43,14 +37,12 @@ and answers in seconds: redirect the client at run time and keep the LM Studio d
 - [ ] The rewritten `requirements.txt` files have not been installed fresh.
 
 ## Data first
-- [ ] `ask_yogasutra`: `data/graph.json` and `graph_orig.json` are tracked (author, 2026-12-25); keep them in any
-      history clean-up. The source of the word-for-word glosses is still unknown.
+- [ ] `ask_yogasutra`: `data/graph.json` and `graph_orig.json` are tracked (author, 2026-12-25); keep them. The source of the word-for-word glosses is still unknown.
 - [ ] Decide on removing files the bots no longer read: `ask_bharat/data/AncientIndia_TwitterThreads_...pdf` and
       `ask_essays/data/pg132.txt`.
 - [ ] Decide on data whose licence is unknown: the GST files in `ask_gst` and `ask_faqs`, `ask_manim`'s manimation file,
       `ask_kautilya`'s translation (edition not confirmed), `ask_yhk`'s Titanic CSV. Replace, remove or keep.
-- [ ] Documents that claim copyright or carry no permission were removed and are listed in `src/SOURCES.md`; they remain
-      in git history until the clean-up.
+- [ ] Documents that claim copyright or carry no permission were removed and are listed in `src/SOURCES.md`.
 - [ ] Score on `questions.jsonl` the kept bots not yet scored: `ask_floorplans`, `ask_manahprarupe` (the others are in
       `docs/bot_scores.md`).
 

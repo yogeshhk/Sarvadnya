@@ -21,5 +21,12 @@ questions, not `questions.jsonl`. The bots' own LM Studio setting was not exerci
 | `ask_suntzu` | 2 | 1 | against `data/pg132.txt` | "know the enemy and know yourself": retrieval missed the well-known passage, so the answer is partial |
 | `ask_graph` | 3 | 3 | against `sample_data.xlsx` | none seen, but the sheet has 5 rows and all are retrieved each time |
 | `ask_text2star` | 4 | 4 | against the sheets in `data/` | none after a fix: the stored answers were being dropped from the index |
+| `ask_faqs` (Streamlit) | 1 | 1 | against the GST FAQ page in `data/` | none seen |
+| `ask_kautilya` (command line and Streamlit) | 2 | 2 | against the full text in `data/` | none after a fix: the Streamlit page read only the table of contents and made up details |
+| `ask_yhk` (Titanic CSV) | 2 | 2 | recomputed with pandas: 342 survivors, mean age 27.92 | none seen |
+| `ask_biomedical` (two general modes) | 2 | 2 | general knowledge; the bot has no source | none seen; graph mode not run |
+| `ask_career_transition` | 1 | 1 | the plan fits the answers given (6 months, mid career, own domains) | none seen; the course names it suggests were not checked |
+| `ask_manim` (code only) | 1 | 1 | "Draw a red square": the code parses and draws one | not rendered |
+| `ask_floorplans` (its `questions.jsonl`) | 3 | 3 | against the request and the stored example plan | none after a fix: the requested area was ignored. The written reply adds amenities that are not in the plan |
 
-Not scored yet: `ask_floorplans`, `ask_manahprarupe`, and `ask_yogasutra` with GraphRAG.
+Not scored yet: `ask_manahprarupe`, and `ask_yogasutra` with GraphRAG.

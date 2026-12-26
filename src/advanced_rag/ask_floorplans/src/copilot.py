@@ -76,8 +76,12 @@ Output: {
             )
             
             constraints = parse_json(response.choices[0].message.content)
+            # The model does not always convert sq ft to sqm, so take a stated area from the text
+            stated = self._fallback_extract(description)['constraints'].get('total_area')
+            if stated:
+                constraints['constraints'] = {**(constraints.get('constraints') or {}), 'total_area': stated}
             return constraints
-        
+
         except Exception as e:
             print(f"Error extracting constraints: {e}")
             return self._fallback_extract(description)
@@ -192,7 +196,11 @@ class FloorPlanGenerator:
         For now, we use a simple algorithm
         """
         rooms = constraints.get('rooms', [])
-        total_area = constraints.get('constraints', {}).get('total_area', 100)
+        total_area = constraints.get('constraints', {}).get('total_area')
+
+        # Share a requested total area over the rooms, never below their minimum; otherwise add a 20% buffer
+        minimum = sum(r.get('min_area', 10) * r.get('count', 1) for r in rooms)
+        scale = max(1.0, total_area / minimum) if total_area and minimum else 1.2
         
         # Simple layout algorithm
         layout_rooms = []
@@ -207,7 +215,7 @@ class FloorPlanGenerator:
             
             for i in range(count):
                 # Calculate room dimensions
-                area = min_area * 1.2  # Add 20% buffer
+                area = min_area * scale
                 
                 # Simple rectangular rooms
                 if room_type == 'bedroom':
