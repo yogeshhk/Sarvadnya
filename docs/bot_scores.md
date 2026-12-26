@@ -13,7 +13,7 @@ check, no eval script), so treat it as a small smoke test.
 | `ask_wikipedia` | 3 | 2 | against the retrieved passages | few-shot learning: retrieval missed, answered "I don't know" |
 | `ask_gst` | 3 | 1 | against the answer in `data/nlp_faq_engine_faqs.csv` | two answers contradict or garble the FAQ entry |
 
-Archived bots, 2026-12-26, with **Groq** (`openai/gpt-oss-20b`) in place of LM Studio, through a temporary wrapper; test
+Archived bots and `ask_floorplans`, 2026-12-26, with **Groq** (`openai/gpt-oss-20b`) in place of LM Studio, through a temporary wrapper; test
 questions, not `questions.jsonl`. The bots' own LM Studio setting was not exercised.
 
 | Bot | Questions run | Pass | How judged | Main failure |
@@ -28,5 +28,8 @@ questions, not `questions.jsonl`. The bots' own LM Studio setting was not exerci
 | `ask_career_transition` | 1 | 1 | the plan fits the answers given (6 months, mid career, own domains) | none seen; the course names it suggests were not checked |
 | `ask_manim` (code only) | 1 | 1 | "Draw a red square": the code parses and draws one | not rendered |
 | `ask_floorplans` (its `questions.jsonl`) | 3 | 3 | against the request and the stored example plan | none after a fix: the requested area was ignored. The written reply adds amenities that are not in the plan |
+
+`ask_manahprarupe` was run once with an English embedding model in place of its missing multilingual one: the app worked,
+retrieval missed, and it said the answer was not in the context. That is not a score.
 
 Not scored yet: `ask_manahprarupe`, and `ask_yogasutra` with GraphRAG.
